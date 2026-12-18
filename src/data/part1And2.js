@@ -25,6 +25,7 @@ export const MEMBERS = [
     accent: '#f59e0b',
     badgeColor: 'amber',
     avatar: '/images/member-argee.png',
+    signature: '/images/signatures/sig-argee.png',
     favoriteWork: 'The Perks of Being a Wallflower',
     favoriteAuthor: 'Stephen Chbosky',
     stats: [
@@ -39,11 +40,11 @@ export const MEMBERS = [
       'I have always been a fan of literature. I love reading classics, modern classics, and I want to be exposed to different types of literature. My joy in reading inspired me to write myself, I have been writing a personal journal for the past 4 years where I am just able to dump all of my thoughts. I have also tried experimenting with writing short essays, and poetry regarding modern issues and thoughts of my own.',
     favoriteLabel: 'Favorite Literary Work',
     favoriteSummary:
-      'My favourite literary work as of now is still The Perks of Being a Wallflower, it is a coming of age story that deals with handling trauma, finding your place, and being comfortable with who you are.',
+      'My favorite literary work as of now is still The Perks of Being a Wallflower; it is a coming-of-age story that deals with handling trauma, finding your place, and being comfortable with who you are.',
     explanation:
-      'The reason why The Perks of Being a Wallflower is my favourite piece of literature is that it perfectly encapsulates the feeling of being a teenager who is currently lost in his place in this world. Another reason why it is my favourite is because I relate to the main character "Charlie", sometimes I am in a room and I just stare at people living their lives while I am just being an observer. Charlie\'s story arc inspired me to become a better person myself.',
+      'The reason why The Perks of Being a Wallflower is my favorite piece of literature is that it perfectly encapsulates the feeling of being a teenager who is currently lost in his place in this world. Another reason why it is my favorite is because I relate to the main character, Charlie; sometimes I am in a room and I just stare at people living their lives while I am just being an observer. Charlie\'s story arc inspired me to become a better person myself.',
     expectations:
-      'My expectation for Literature 101 is to enhance my critical thinking skills in reading literature. I expect to become a better reader by having the skill to know in what point of view I should be looking a literature into. I also expect that by being a better reader I am also able to be able to write my own stories and piece of literature.',
+      'My expectation for Literature 101 is to enhance my critical thinking skills in reading literature. I expect to become a better reader by having the skill to know in what point of view I should be looking at literature. I also expect that by being a better reader I am also able to write my own stories and pieces of literature.',
   },
   {
     id: 'aaron',
@@ -56,6 +57,7 @@ export const MEMBERS = [
     accent: '#38bdf8',
     badgeColor: 'sky',
     avatar: '/images/member-aaron.jpg',
+    signature: '/images/signatures/sig-aaron.png',
     favoriteWork: '"The Lottery"',
     favoriteAuthor: 'Shirley Jackson',
     stats: [
@@ -86,6 +88,7 @@ export const MEMBERS = [
     accent: '#10b981',
     badgeColor: 'emerald',
     avatar: '/images/member-miggy.jpg',
+    signature: '/images/signatures/sig-miggy.png',
     favoriteWork: 'To Kill a Mockingbird',
     favoriteAuthor: 'Harper Lee',
     stats: [
@@ -116,6 +119,7 @@ export const MEMBERS = [
     accent: '#f43f5e',
     badgeColor: 'rose',
     avatar: '/images/member-jaycee.png',
+    signature: '/images/signatures/sig-jaycee.png',
     favoriteWork: 'G.L. Stark (GL)',
     favoriteAuthor: 'FlipTop Battle Rapper & Poet',
     stats: [
@@ -146,6 +150,7 @@ export const MEMBERS = [
     accent: '#a855f7',
     badgeColor: 'purple',
     avatar: '/images/member-elton.png',
+    signature: '/images/signatures/sig-elton.png',
     favoriteWork: 'Ibong Adarna',
     favoriteAuthor: 'Anonymous (Filipino Corrido)',
     stats: [
@@ -181,7 +186,8 @@ export const PART2_SUMMARIES = [
     title: 'Hebrew and Biblical Literature',
     region: 'Ancient Israel & the Near East',
     era: 'c. 1200 BCE – 1st Century AD',
-    author: 'Diano, Francis Miguel',
+    author: 'Francis Miguel Diano',
+    reviewedBy: 'Aaron Cumahig',
     authorId: 'miggy',
     accent: '#d97706',
     image: '/images/art/tradition-hebrew.jpg',
@@ -208,7 +214,8 @@ export const PART2_SUMMARIES = [
     title: 'Greek Literature',
     region: 'Ancient Greece & the Mediterranean',
     era: 'c. 800 – 300 BCE',
-    author: 'Cabansag, Jaycee Kent',
+    author: 'Jaycee Kent Cabansag',
+    reviewedBy: 'John Elton Geromo',
     authorId: 'jaycee',
     accent: '#2563eb',
     image: '/images/art/tradition-greek.png',
@@ -229,7 +236,8 @@ export const PART2_SUMMARIES = [
     title: 'English and American Literature',
     region: 'England, then the United States',
     era: 'Anglo-Saxon England (c. AD 700) – 19th-Century America & Beyond',
-    author: 'Paquibot, Argee Boy',
+    author: 'Argee Boy Paquibot',
+    reviewedBy: 'Francis Miguel Diano',
     authorId: 'argee',
     accent: '#9333ea',
     image: '/images/art/tradition-english.png',

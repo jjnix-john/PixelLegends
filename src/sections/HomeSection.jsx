@@ -76,7 +76,7 @@ const QUEST_CHAPTERS = [
     id: 'archive',
     part: 'ARCHIVE',
     title: 'Appendices & References',
-    desc: 'Required Content Checklist, Group Agreement, Contribution Log, Peer Evaluation Forms, and 19 APA 7th references.',
+    desc: 'Required Content Checklist, Group Agreement, Contribution Log, Peer Evaluation Forms, and 32 APA 7th references.',
     icon: FolderArchive,
     color: '#94a3b8',
   },
@@ -155,7 +155,7 @@ export function HomeSection({ onNavigate, onZoom, onOpenQuiz, visitedTabs }) {
             { num: '02', label: 'CRITICAL ANALYSES', color: 'text-rose-400' },
             { num: '02', label: 'ORIGINAL POEMS', color: 'text-orange-400' },
             { num: '15', label: 'REFLECTIONS', color: 'text-emerald-400' },
-            { num: '19', label: 'APA REFERENCES', color: 'text-purple-400' },
+            { num: '32', label: 'APA REFERENCES', color: 'text-purple-400' },
           ].map((stat, idx) => (
             <div
               key={stat.label}

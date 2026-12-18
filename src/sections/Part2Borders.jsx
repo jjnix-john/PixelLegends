@@ -98,9 +98,17 @@ export function Part2Borders({ onZoom, onPlaySfx }) {
                         {trad.title}
                       </h3>
                     </div>
-                    <div className="inline-flex items-center gap-2 pixel-inset px-3 py-1.5 text-xs mb-5">
-                      <span className="font-pixel-ui text-amber-400">WRITTEN BY:</span>
-                      <span className="font-semibold">{trad.author}</span>
+                    <div className="flex flex-wrap items-center gap-2 mb-5">
+                      <div className="inline-flex items-center gap-2 pixel-inset px-3 py-1.5 text-xs">
+                        <span className="font-pixel-ui text-amber-400">WRITTEN BY:</span>
+                        <span className="font-semibold">{trad.author}</span>
+                      </div>
+                      {trad.reviewedBy && (
+                        <div className="inline-flex items-center gap-2 pixel-inset px-3 py-1.5 text-xs">
+                          <span className="font-pixel-ui text-emerald-400">REVIEWED BY:</span>
+                          <span className="font-semibold">{trad.reviewedBy}</span>
+                        </div>
+                      )}
                     </div>
 
                     <div className="space-y-4 text-sm sm:text-[15px] leading-relaxed" style={{ color: 'var(--text-secondary)' }}>

@@ -23,10 +23,13 @@ const ARCHIVE_TABS = [
 
 export function ArchiveSection({ onPlaySfx }) {
   const [tab, setTab] = useState('checklist');
-  const [selectedEvaluator, setSelectedEvaluator] = useState(MEMBERS[3].id); // Jaycee default
+  const [selectedEvaluator, setSelectedEvaluator] = useState('jaycee');
 
-  const evaluator = MEMBERS.find((m) => m.id === selectedEvaluator) || MEMBERS[0];
-  const others = MEMBERS.filter((m) => m.id !== evaluator.id);
+  const memberById = Object.fromEntries(MEMBERS.map((m) => [m.id, m]));
+  const evalData = ARCHIVE_DATA.peerEvaluations[selectedEvaluator] || ARCHIVE_DATA.peerEvaluations.jaycee;
+  const evalMembers = evalData.order.map((id) => memberById[id]).filter(Boolean);
+  const evaluator = evalMembers[0];
+  const others = evalMembers.slice(1);
 
   return (
     <div className="space-y-8 animate-pixel-in">
@@ -125,15 +128,29 @@ export function ArchiveSection({ onPlaySfx }) {
           </div>
 
           <div className="mt-6 pt-5 border-t border-white/10">
-            <div className="font-pixel-ui text-xs text-sky-400 mb-3">MEMBER SIGNATORIES</div>
+            <div className="font-pixel-ui text-xs text-sky-400 mb-3">
+              MEMBER NAMES &amp; SIGNATURES (SIGNED 12/18/2026)
+            </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
-              {MEMBERS.map((m) => (
-                <div key={m.id} className="pixel-box-sm p-3 text-center">
-                  <div className="font-literary italic text-sm text-amber-300 border-b border-dashed border-white/30 pb-1.5 mb-1.5">
-                    {m.displayName}
+              {ARCHIVE_DATA.signatories.map((sig) => (
+                <div key={sig.memberId} className="pixel-box-sm p-3 text-center flex flex-col justify-between">
+                  <div className="bg-white border-2 border-black h-16 flex items-center justify-center p-1.5 mb-2.5 overflow-hidden">
+                    <img
+                      src={sig.signature}
+                      alt={`Signature of ${sig.name}`}
+                      className="max-h-full max-w-full object-contain"
+                    />
                   </div>
-                  <div className="font-pixel-ui text-[9px]" style={{ color: 'var(--text-muted)' }}>
-                    {m.role}
+                  <div>
+                    <div className="font-pixel-ui text-[11px] font-bold leading-snug">
+                      {sig.name}
+                    </div>
+                    <div className="text-[10px] mt-0.5" style={{ color: 'var(--text-muted)' }}>
+                      {sig.role}
+                    </div>
+                    <div className="font-pixel-micro text-[8px] text-emerald-400 mt-1.5">
+                      SIGNED {sig.date}
+                    </div>
                   </div>
                 </div>
               ))}
@@ -212,14 +229,20 @@ export function ArchiveSection({ onPlaySfx }) {
             ))}
           </div>
 
-          <div className="pixel-inset p-4 mb-4 text-xs sm:text-sm flex flex-wrap gap-x-6 gap-y-1">
-            <div>
-              <span className="font-pixel-ui text-amber-400">EVALUATOR (SELF): </span>
-              <span className="font-semibold">{evaluator.name}</span>
+          <div className="pixel-inset p-4 mb-4 text-xs sm:text-sm space-y-1.5">
+            <div className="flex flex-wrap gap-x-6 gap-y-1">
+              <div>
+                <span className="font-pixel-ui text-amber-400">EVALUATOR (SELF): </span>
+                <span className="font-semibold">{evalData.evaluatorName}</span>
+              </div>
+              <div>
+                <span className="font-pixel-ui text-sky-400">GROUP: </span>
+                <span className="font-semibold">Pixel Legends (BSIT-4B)</span>
+              </div>
             </div>
-            <div>
-              <span className="font-pixel-ui text-sky-400">GROUP: </span>
-              <span className="font-semibold">Pixel Legends (BSIT-4B)</span>
+            <div className="text-[11px]" style={{ color: 'var(--text-muted)' }}>
+              Legend: Self = {evaluator.name}
+              {others.map((o, idx) => ` | M${idx + 2} = ${o.name}`).join('')}
             </div>
           </div>
 
@@ -261,6 +284,26 @@ export function ArchiveSection({ onPlaySfx }) {
                 </tr>
               </tbody>
             </table>
+          </div>
+
+          {/* Evaluator's Qualitative Reflections */}
+          <div className="mt-5 grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div className="pixel-inset p-4 border-l-4 border-emerald-400">
+              <div className="font-pixel-ui text-xs text-emerald-400 mb-2">
+                1. MOST VALUABLE CONTRIBUTION OF EACH MEMBER
+              </div>
+              <p className="text-xs sm:text-sm leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
+                {evalData.mostValuable}
+              </p>
+            </div>
+            <div className="pixel-inset p-4 border-l-4 border-amber-400">
+              <div className="font-pixel-ui text-xs text-amber-400 mb-2">
+                2. CHALLENGES ENCOUNTERED &amp; HOW THEY WERE ADDRESSED
+              </div>
+              <p className="text-xs sm:text-sm leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
+                {evalData.challenges}
+              </p>
+            </div>
           </div>
         </PixelCard>
       )}

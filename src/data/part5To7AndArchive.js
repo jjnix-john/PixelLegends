@@ -83,7 +83,7 @@ export const PART5_COMPARATIVE = {
       number: 'THEME 02',
       title: 'Freedom and Oppression',
       accent: '#38bdf8',
-      mainIdea: 'What holds both characters is not chains but poverty, custom, religion and fear.',
+      mainIdea: 'What holds both characters is not chains but poverty, custom, religion, and fear.',
       takeaway:
         'Real freedom needs an open door and also the courage and readiness to walk through it.',
       rows: [
@@ -242,7 +242,7 @@ export const PART6_REFLECTIONS = [
   {
     id: 'argee-1',
     memberId: 'argee',
-    author: 'Argee Paquibot',
+    author: 'Argee Boy Paquibot',
     number: 1,
     topic: 'Faith and Spirituality',
     works: 'The Alchemist by Paulo Coelho; Life of Pi by Yann Martel',
@@ -257,7 +257,7 @@ export const PART6_REFLECTIONS = [
   {
     id: 'argee-2',
     memberId: 'argee',
-    author: 'Argee Paquibot',
+    author: 'Argee Boy Paquibot',
     number: 2,
     topic: 'The Beauty of Language',
     works: 'The Little Prince by Antoine de Saint-Exupéry; "The Road Not Taken" by Robert Frost',
@@ -271,7 +271,7 @@ export const PART6_REFLECTIONS = [
   {
     id: 'argee-3',
     memberId: 'argee',
-    author: 'Argee Paquibot',
+    author: 'Argee Boy Paquibot',
     number: 3,
     topic: 'Literature in the Modern World',
     works:
@@ -484,7 +484,7 @@ export const PART7_FINALE = {
   closingStatements: [
     {
       memberId: 'argee',
-      name: 'Argee Paquibot',
+      name: 'Argee Boy Paquibot',
       takeaway: 'Behind every quiet face is a full story worth listening to.',
       statement:
         'After exploring the world through literature, the realization I will carry with me is that every person is living a story I can only see from the outside. Like Charlie in The Perks of Being a Wallflower, I often watch people from the edge of the room, and literature showed me what that view misses. "Footnote to Youth" taught me that a single rushed choice can shape a whole life, while "Eveline" showed how fear can freeze someone at the very edge of change. As someone who has kept a journal for four years, I now see that writing my own thoughts is a small way of understanding others too. This will influence how I understand humanity by reminding me that behind every quiet face is a full story worth listening to.',
@@ -522,26 +522,26 @@ export const PART7_FINALE = {
 
 export const ARCHIVE_DATA = {
   checklist: [
-    { item: 'Group Agreement', date: '12/11/2026', owner: 'Paquibot, Argee' },
+    { item: 'Group Agreement', date: '12/11/2026', owner: 'Argee Boy Paquibot' },
     { item: 'PART 1. Our Literary Identities', date: '12/17/2026', owner: 'All Members' },
     { item: 'Individual Literary Profiles', date: '12/17/2026', owner: 'All Members' },
     { item: 'Group Introduction', date: '12/17/2026', owner: 'All Members' },
-    { item: 'PART 2. Literature Across Borders', date: '12/17/2026', owner: 'Paquibot, Argee' },
-    { item: 'Executive Summary 1 – Hebrew and Biblical Literature', date: '12/17/2026', owner: 'Diano, Francis Miguel' },
-    { item: 'Executive Summary 2 – Greek Literature', date: '12/17/2026', owner: 'Cabansag, Jaycee' },
-    { item: 'Executive Summary 3 – English and American Literature', date: '12/17/2026', owner: 'Paquibot, Argee' },
-    { item: 'World Literature Map / Illustrated Timeline', date: '12/17/2026', owner: 'Paquibot, Argee' },
-    { item: 'PART 3. Beyond the Story', date: '12/17/2026', owner: 'Geromo, John Elton' },
-    { item: 'Literary Analysis 1 (The Iliad)', date: '12/17/2026', owner: 'Geromo, John Elton' },
-    { item: 'Literary Analysis 2 ("The Cask of Amontillado")', date: '12/17/2026', owner: 'Geromo, John Elton' },
+    { item: 'PART 2. Literature Across Borders', date: '12/17/2026', owner: 'Argee Boy Paquibot' },
+    { item: 'Executive Summary 1 – Hebrew and Biblical Literature', date: '12/17/2026', owner: 'Francis Miguel Diano' },
+    { item: 'Executive Summary 2 – Greek Literature', date: '12/17/2026', owner: 'Jaycee Kent Cabansag' },
+    { item: 'Executive Summary 3 – English and American Literature', date: '12/17/2026', owner: 'Argee Boy Paquibot' },
+    { item: 'World Literature Map / Illustrated Timeline', date: '12/17/2026', owner: 'Argee Boy Paquibot' },
+    { item: 'PART 3. Beyond the Story', date: '12/17/2026', owner: 'John Elton Geromo' },
+    { item: 'Literary Analysis 1 – The Iliad', date: '12/17/2026', owner: 'John Elton Geromo' },
+    { item: 'Literary Analysis 2 – "The Cask of Amontillado"', date: '12/17/2026', owner: 'John Elton Geromo' },
     { item: 'PART 4. Literature Reimagined', date: '12/17/2026', owner: 'All Members' },
-    { item: 'Creative Adaptation ("The Same Sun")', date: '12/17/2026', owner: 'All Members' },
+    { item: 'Creative Adaptation', date: '12/17/2026', owner: 'All Members' },
     { item: 'Script / Storyboard / Manuscript', date: '12/17/2026', owner: 'All Members' },
     { item: 'Creative Process Documentation', date: '12/17/2026', owner: 'All Members' },
-    { item: 'PART 5. The Universal Human Experience', date: '12/17/2026', owner: 'Cabansag, Jaycee' },
-    { item: 'Comparative Literary and Thematic Study', date: '12/17/2026', owner: 'Cabansag, Jaycee' },
-    { item: 'Ekphrastic Interpretation ("What the Dust Remembers")', date: '12/17/2026', owner: 'Cabansag, Jaycee' },
-    { item: "Artist's Statement", date: '12/17/2026', owner: 'Cabansag, Jaycee' },
+    { item: 'PART 5. The Universal Human Experience', date: '12/17/2026', owner: 'Jaycee Kent Cabansag' },
+    { item: 'Comparative Literary and Thematic Study', date: '12/17/2026', owner: 'Jaycee Kent Cabansag' },
+    { item: 'Ekphrastic Interpretation', date: '12/17/2026', owner: 'Jaycee Kent Cabansag' },
+    { item: "Artist's Statement", date: '12/17/2026', owner: 'Jaycee Kent Cabansag' },
     { item: 'PART 6. Reflections Between the Lines', date: '12/17/2026', owner: 'All Members' },
     { item: 'Individual Reflection 1 – Each Member', date: '12/17/2026', owner: 'All Members' },
     { item: 'Individual Reflection 2 – Each Member', date: '12/17/2026', owner: 'All Members' },
@@ -549,16 +549,16 @@ export const ARCHIVE_DATA = {
     { item: 'PART 7. Final Reflection', date: '12/17/2026', owner: 'All Members' },
     { item: 'Group Synthesis', date: '12/17/2026', owner: 'All Members' },
     { item: 'Individual Closing Statements', date: '12/17/2026', owner: 'All Members' },
-    { item: 'Individual Contribution Log', date: '12/17/2026', owner: 'All Members' },
-    { item: 'Peer Evaluation Forms', date: '12/17/2026', owner: 'All Members' },
-    { item: 'Complete References (APA 7th)', date: '12/17/2026', owner: 'All Members' },
+    { item: 'Individual Contribution Log (Appendix B)', date: '12/18/2026', owner: 'All Members' },
+    { item: 'Peer Evaluation Forms (Appendix C)', date: '12/18/2026', owner: 'All Members' },
+    { item: 'Complete References (APA 7th Edition)', date: '12/18/2026', owner: 'All Members' },
   ],
   groupAgreement: [
     { item: 'Group Name', value: 'Pixel Legends' },
     {
       item: 'Members',
       value:
-        'Cabansag, Jaycee Kent · Cumahig, Aaron · Diano, Francis Miguel · Geromo, John Elton · Paquibot, Argee Boy',
+        'Cabansag, Jaycee Kent; Cumahig, Aaron; Diano, Francis Miguel; Geromo, John Elton; Paquibot, Argee Boy',
     },
     {
       item: 'Meeting Schedule',
@@ -568,7 +568,7 @@ export const ARCHIVE_DATA = {
     {
       item: 'Division of Responsibilities',
       value:
-        'All five members will complete their individual literary reflections. Group sections (introduction, critical analysis, formatting, and final proofreading) will be divided equally among members, with each person responsible for drafting and reviewing their assigned part.',
+        'All five members will complete their individual literary profiles, three reflections, and closing statements. Group sections (introduction, executive summaries, critical analyses, creative adaptation, thematic study, formatting, and proofreading) are divided fairly among members according to assigned roles.',
     },
     {
       item: 'Internal Deadlines',
@@ -593,20 +593,25 @@ export const ARCHIVE_DATA = {
     {
       item: 'Citation and Academic Integrity Rules',
       value:
-        'All written analyses and reflections must be original, properly credit every contributor, and cite literary works and sources in APA 7th edition format.',
+        'All literary analyses, creative adaptations, and individual reflections must be original work by the group members. All primary literary works, secondary sources, and borrowed visual materials will be properly cited using APA 7th edition format. Plagiarism and unacknowledged AI-generated submissions are strictly prohibited; all written sections will undergo peer review before finalization.',
     },
   ],
+  signatories: [
+    { memberId: 'jaycee', name: 'Cabansag, Jaycee Kent', role: 'Documentation Officer', date: '12/18/2026', signature: '/images/signatures/sig-jaycee.png' },
+    { memberId: 'aaron', name: 'Cumahig, Aaron', role: 'Literary Research Lead', date: '12/18/2026', signature: '/images/signatures/sig-aaron.png' },
+    { memberId: 'miggy', name: 'Diano, Francis Miguel', role: 'Literary Editor', date: '12/18/2026', signature: '/images/signatures/sig-miggy.png' },
+    { memberId: 'elton', name: 'Geromo, John Elton', role: 'Creative Director & Design Lead', date: '12/18/2026', signature: '/images/signatures/sig-elton.png' },
+    { memberId: 'argee', name: 'Paquibot, Argee Boy', role: 'Group Coordinator', date: '12/18/2026', signature: '/images/signatures/sig-argee.png' },
+  ],
   contributionLog: [
-    { date: '12/11/2026', member: 'Paquibot, Argee Boy', task: 'Group Agreement setup, workspace coordination, and task scheduling', initials: 'ABP' },
-    { date: '12/13/2026', member: 'All Members', task: 'Discord kickoff meeting, role assignment, and Part 1 Individual Literary Profiles', initials: 'ALL' },
-    { date: '12/14/2026', member: 'Diano, Francis Miguel', task: 'Executive Summary 1 (Hebrew & Biblical Literature) & editorial review', initials: 'FMD' },
-    { date: '12/14/2026', member: 'Cabansag, Jaycee Kent', task: 'Executive Summary 2 (Greek Literature) & Part 4 poem drafting ("The Same Sun")', initials: 'JKC' },
-    { date: '12/14/2026', member: 'Paquibot, Argee Boy', task: 'Executive Summary 3 (English & American Literature) & Context Map layout', initials: 'ABP' },
-    { date: '12/15/2026', member: 'Geromo, John Elton', task: 'Part 3 Critical Literary Analyses (The Iliad & "The Cask of Amontillado")', initials: 'JEG' },
-    { date: '12/15/2026', member: 'Cumahig, Aaron', task: 'Literary research verification, Part 4 Changes & Themes comparison tables', initials: 'AC' },
-    { date: '12/16/2026', member: 'Cabansag, Jaycee Kent', task: 'Part 5 Comparative Thematic Study, Ekphrastic Poem ("What the Dust Remembers") & Artist\'s Statement', initials: 'JKC' },
-    { date: '12/16/2026', member: 'All Members', task: 'Part 6 Individual Reflections (3 per member) and peer reviews across tabs', initials: 'ALL' },
-    { date: '12/17/2026', member: 'All Members', task: 'Part 7 Group Synthesis, Individual Closing Statements, APA References, Checklist & Web Portfolio build', initials: 'ALL' },
+    { date: '12/10/2026', member: 'All Members', task: 'Initial group meeting; role assignment and Group Agreement planning', initials: '—' },
+    { date: '12/11/2026', member: 'Paquibot, Argee Boy', task: 'Finalized Group Agreement; drafted Executive Summary 3 and Literary Context Map', initials: 'ABP' },
+    { date: '12/14/2026', member: 'Diano, Francis Miguel', task: 'Drafted Executive Summary 1; compiled Part 4 process documentation; reviewed and edited written sections', initials: 'FMD' },
+    { date: '12/15/2026', member: 'Cabansag, Jaycee Kent', task: 'Drafted Executive Summary 2, Part 4 poem ("The Same Sun"), Part 5 Thematic Study, and Ekphrastic Interpretation ("What the Dust Remembers")', initials: 'JKC' },
+    { date: '12/16/2026', member: 'Geromo, John Elton', task: 'Authored Part 3 Critical Literary Analyses (The Iliad and "The Cask of Amontillado"); Part 4 creative concept and visual design', initials: 'JEG' },
+    { date: '12/16/2026', member: 'Cumahig, Aaron', task: 'Conducted literary research; created Part 4 Changes and Themes tables; verified APA 7th edition references', initials: 'AC' },
+    { date: '12/17/2026', member: 'All Members', task: 'Completed Part 1 Individual Profiles, Part 6 Reflections (3 per member), Part 7 Group Synthesis & Closing Statements, and Peer Review', initials: '—' },
+    { date: '12/18/2026', member: 'All Members', task: 'Final formatting, APA reference consolidation, and portfolio quality check', initials: '—' },
   ],
   peerEvalCriteria: [
     'Attended meetings and participated actively',
@@ -616,6 +621,48 @@ export const ARCHIVE_DATA = {
     'Participated in creative activities and production',
     'Helped the group complete the portfolio',
   ],
+  peerEvaluations: {
+    jaycee: {
+      evaluatorName: 'Cabansag, Jaycee Kent',
+      order: ['jaycee', 'aaron', 'miggy', 'elton', 'argee'],
+      mostValuable:
+        'Argee led Part 2 smoothly, pulling together the English and American Literature summary and the Literary Context Map while keeping our group organized. Elton delivered deep, thoughtful analyses of The Iliad and "The Cask of Amontillado" for Part 3. Miggy tied everything together in Part 7 with our Group Synthesis and helped keep our writing sharp. Aaron handled the Appendices and made sure our documentation and references were complete. On my end, I focused on Part 5—building the comparative thematic study of "Footnote to Youth" and "Eveline" along with the ekphrastic poem "What the Dust Remembers."',
+      challenges:
+        'Our biggest hurdle was juggling this portfolio alongside our capstone project, other major BSIT requirements, and OJT internship applications. Because everyone had different schedules and interview deadlines, we shifted to asynchronous check-ins on Discord, split the sections cleanly from day one, and worked in a shared Google Doc so each of us could contribute whenever we had an open window.',
+    },
+    aaron: {
+      evaluatorName: 'Cumahig, Aaron',
+      order: ['aaron', 'jaycee', 'miggy', 'elton', 'argee'],
+      mostValuable:
+        'Each member took clear ownership of their assigned part: Argee handled Part 2\'s literary overview and context map and kept track of our progress; Elton produced the critical analyses for Part 3 with strong textual detail; Jaycee drove Part 5\'s thematic comparison and ekphrastic poetry; and Miggy synthesized our overall learning experience in Part 7. For my part, I organized the Appendices—setting up the Group Agreement, contribution logs, peer evaluation forms, and checking our references so the final submission stayed complete.',
+      challenges:
+        'Balancing our Literature 101 portfolio with capstone deliverables, deadlines from other subjects, and ongoing OJT applications made finding common meeting times tough. We solved this by setting clear internal deadlines 48 hours ahead, communicating quick updates on Discord, and reviewing each other\'s sections asynchronously so no one got bottlenecked.',
+    },
+    miggy: {
+      evaluatorName: 'Diano, Francis Miguel',
+      order: ['miggy', 'jaycee', 'aaron', 'elton', 'argee'],
+      mostValuable:
+        'Argee made Part 2 stand out by putting together the Literature Across Borders summaries and context map while coordinating the team. Elton brought strong critical depth to Part 3 through his analyses of The Iliad and Poe\'s "The Cask of Amontillado." Jaycee\'s work on Part 5—especially comparing "Footnote to Youth" and "Eveline" and writing "What the Dust Remembers"—gave the portfolio real creative weight. Aaron took care of the Appendices and kept all our group records and citations in order. I focused on Part 7, writing and refining our Group Synthesis and helping edit the final reflection pieces.',
+      challenges:
+        'Time management was our main challenge since all five of us were simultaneously working on our capstone system, finishing other course requirements, and sending out resumes for OJT internships. We addressed this by breaking the portfolio into independent parts, tracking progress through Discord, and stepping in to proofread each other\'s drafts whenever someone was busy with an interview or another deadline.',
+    },
+    elton: {
+      evaluatorName: 'Geromo, John Elton',
+      order: ['elton', 'jaycee', 'aaron', 'miggy', 'argee'],
+      mostValuable:
+        'Argee anchored Part 2 with the English and American Literature summary and Literary Context Map, while also keeping everyone aligned as coordinator. Jaycee elevated Part 5 with a sharp comparative study of "Footnote to Youth" and "Eveline" paired with an original ekphrastic piece. Miggy gave the portfolio a strong finish in Part 7 by capturing our shared takeaways in the Group Synthesis. Aaron kept the backend of the project solid by handling the Appendices and documentation. For my contribution, I led Part 3\'s critical literary analyses and helped shape the visual direction of the portfolio.',
+      challenges:
+        'The hardest part was coordinating five packed fourth-year schedules—between capstone sprints, other subject requirements, and OJT internship hunting, we rarely had long stretches to meet live. We overcame this by agreeing on a clear division of labor early, keeping all drafts centralized in one shared document, and using short Discord updates to stay on track without eating into everyone\'s other commitments.',
+    },
+    argee: {
+      evaluatorName: 'Paquibot, Argee Boy',
+      order: ['argee', 'jaycee', 'aaron', 'miggy', 'elton'],
+      mostValuable:
+        'Elton carried Part 3 with thorough, well-structured literary criticisms of The Iliad and "The Cask of Amontillado." Jaycee brought both analytical clarity and creativity to Part 5 through the thematic study and his ekphrastic poem. Miggy wrapped up our journey in Part 7 with a cohesive Group Synthesis and careful editing. Aaron ensured nothing fell through the cracks by managing the Appendices and supporting our research documentation. My main contribution was leading Part 2—completing the English and American Literature executive summary and Literary Context Map—while coordinating our group\'s timeline.',
+      challenges:
+        'As graduating BSIT students, our biggest difficulty was balancing this portfolio with capstone revisions, heavy workloads from other subjects, and applying for OJT internships. Rather than forcing long synchronous meetings, we relied on clear role assignments, internal buffer deadlines, and active Discord communication so every member could finish their part on time without burning out.',
+    },
+  },
   references: [
     {
       citation: 'Almario, V. S. (2001). Ibong Adarna (2nd ed.). Adarna House.',
@@ -625,6 +672,11 @@ export const ARCHIVE_DATA = {
       citation:
         'Beowulf (F. B. Gummere, Trans.). (1910). Project Gutenberg. (Original work composed ca. 700–1000 C.E.)',
       url: 'https://www.gutenberg.org/ebooks/981',
+    },
+    {
+      citation:
+        'Brooker, C. (Creator). (2011–present). Black Mirror [TV series]. Zeppotron; House of Tomorrow; Netflix.',
+      url: null,
     },
     {
       citation: 'Chbosky, S. (1999). The perks of being a wallflower. MTV Books/Pocket Books.',
@@ -637,11 +689,30 @@ export const ARCHIVE_DATA = {
     },
     {
       citation:
+        'Coelho, P. (1993). The alchemist (A. R. Clarke, Trans.). HarperCollins. (Original work published 1988)',
+      url: null,
+    },
+    {
+      citation: 'Collins, S. (2008). The hunger games. Scholastic Press.',
+      url: null,
+    },
+    {
+      citation:
         'Cretton, D. D. (Director). (2026). Spider-Man: Brand new day [Film]. Columbia Pictures; Marvel Studios.',
       url: null,
     },
     {
+      citation:
+        'Frost, R. (1916). The road not taken. In Mountain interval (p. 9). Henry Holt and Company.',
+      url: null,
+    },
+    {
       citation: 'Hamilton, E. (1942). Mythology. Little, Brown and Company.',
+      url: null,
+    },
+    {
+      citation:
+        'Henry, O. (1906). The gift of the Magi. In The four million (pp. 16–25). McClure, Phillips & Co. (Original work published 1905)',
       url: null,
     },
     {
@@ -678,6 +749,19 @@ export const ARCHIVE_DATA = {
       url: null,
     },
     {
+      citation: 'Martel, Y. (2001). Life of Pi. Knopf Canada.',
+      url: null,
+    },
+    {
+      citation:
+        'Maupassant, G. de. (2006). The necklace. In Original short stories (A. M. C. McMaster, A. E. Henderson, M. Quesada, & Others, Trans.). Project Gutenberg. (Original work published 1884)',
+      url: 'https://www.gutenberg.org/ebooks/3090',
+    },
+    {
+      citation: 'Orwell, G. (1945). Animal farm: A fairy story. Secker and Warburg.',
+      url: null,
+    },
+    {
       citation:
         'Ovid. (1851). The metamorphoses of Ovid, books VIII–XV (H. T. Riley, Trans.). Project Gutenberg. (Original work published 8 C.E.)',
       url: 'https://www.gutenberg.org/ebooks/26073',
@@ -695,6 +779,31 @@ export const ARCHIVE_DATA = {
       citation:
         'Poetry Foundation. (n.d.). Henry Wadsworth Longfellow. Retrieved December 18, 2026.',
       url: 'https://www.poetryfoundation.org/poets/henry-wadsworth-longfellow',
+    },
+    {
+      citation:
+        'Saint-Exupéry, A. de. (1943). The little prince (K. Woods, Trans.). Reynal & Hitchcock.',
+      url: null,
+    },
+    {
+      citation:
+        'Shakespeare, W. (1998a). Macbeth. Project Gutenberg. (Original work published 1623)',
+      url: 'https://www.gutenberg.org/ebooks/1533',
+    },
+    {
+      citation:
+        'Shakespeare, W. (1998b). Romeo and Juliet. Project Gutenberg. (Original work published 1597)',
+      url: 'https://www.gutenberg.org/ebooks/1513',
+    },
+    {
+      citation:
+        'Shelley, M. (1993). Frankenstein; or, the modern Prometheus. Project Gutenberg. (Original work published 1818)',
+      url: 'https://www.gutenberg.org/ebooks/84',
+    },
+    {
+      citation:
+        'Stevenson, R. L. (1992). The strange case of Dr. Jekyll and Mr. Hyde. Project Gutenberg. (Original work published 1886)',
+      url: 'https://www.gutenberg.org/ebooks/43',
     },
     {
       citation:

@@ -384,13 +384,13 @@ export const PART4_ADAPTATION = {
     },
   ],
   concept:
-    'Our poem, "The Same Sun," retells "Footnote to Youth" through the voices of the people inside it. Villa tells the story through a narrator who follows mostly Dodong. We let Dodong, his father, Teang and Blas each speak for themselves. The poem is circular: the stanza where Blas announces his wedding repeats Dodong\'s opening stanza almost word for word, and the father\'s silence is repeated too. The shape of the poem becomes the story\'s message: the cycle repeats.',
+    'Our poem, "The Same Sun," retells "Footnote to Youth" through the voices of the people inside it. Villa tells the story through a narrator who follows mostly Dodong. We let Dodong, his father, Teang, and Blas each speak for themselves. The poem is circular: the stanza where Blas announces his wedding repeats Dodong\'s opening stanza almost word for word, and the father\'s silence is repeated too. The shape of the poem becomes the story\'s message: the cycle repeats.',
   objectives: [
-    'Preserve the central message: youth rushes into love and adulthood, and the consequences last a lifetime.',
-    "Give silent characters a voice. In the story, Teang's suffering and the father's thoughts are mostly unspoken. The poem lets them speak, so the reader sees the cost from every side.",
-    'Make the cycle visible through mirrored stanzas that repeat almost word for word from one generation to the next.',
-    "Offer a reinterpretation: the father's silence is read as a failure of responsibility, not only as respect for his son's choice.",
-    'Show appreciation of language through imagery from Filipino farm life: the carabao, the plow, rice that is never enough, cracked paddies.',
+    'Preserve the central message: Youth rushes into love and adulthood, and the consequences last a lifetime.',
+    "Give silent characters a voice: In the story, Teang's suffering and the father's thoughts are mostly unspoken. The poem lets them speak, so the reader sees the cost from every side.",
+    'Make the cycle visible: Through mirrored stanzas that repeat almost word for word from one generation to the next.',
+    "Offer a reinterpretation: The father's silence is read as a failure of responsibility, not only as respect for his son's choice.",
+    'Show appreciation of language: Through imagery from Filipino farm life: the carabao, the plow, rice that is never enough, cracked paddies.',
   ],
   changesTable: [
     {
@@ -463,11 +463,11 @@ export const PART4_ADAPTATION = {
     },
   ],
   responsibilities: [
-    { member: 'Cabansag, Jaycee Kent', role: 'Group leader; poem drafting and final editing' },
-    { member: 'Paquibot, Argee Boy', role: 'Summary and cultural background; Works Cited' },
-    { member: 'Geromo, John Elton', role: 'Creative concept and adaptation objectives' },
-    { member: 'Cumahig, Aaron', role: 'Changes and themes tables' },
-    { member: 'Diano, Francis Miguel', role: 'Process documentation; compiling the final document' },
+    { member: 'Jaycee Kent Cabansag', role: 'Group leader; poem drafting and final editing' },
+    { member: 'Argee Boy Paquibot', role: 'Summary and cultural background; Works Cited' },
+    { member: 'John Elton Geromo', role: 'Creative concept and adaptation objectives' },
+    { member: 'Aaron Cumahig', role: 'Changes and themes tables' },
+    { member: 'Francis Miguel Diano', role: 'Process documentation; compiling the final document' },
   ],
   processDocs: [
     {
