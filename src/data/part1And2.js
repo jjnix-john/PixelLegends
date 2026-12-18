@@ -8,7 +8,7 @@ export const PROJECT_META = {
   school: 'University of Cebu Lapu-Lapu and Mandaue (UCLM)',
   term: 'December 2026',
   heroImage: '/images/art/hero-library.jpg',
-  groupPhoto: '/images/group-photo.png',
+  groupPhoto: '/images/group-photo.jpg',
   epigraph:
     'Every story carries a voice. Every poem carries an emotion. Every literary work carries a piece of humanity. Our task is not simply to read the stories of the world, but to understand the people, cultures, and experiences behind them.',
 };
